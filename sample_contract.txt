@@ -1,0 +1,12 @@
+SAMPLE SERVICES AGREEMENT
+
+1. Services. The Provider shall deliver the services described in Schedule A.
+2. Confidentiality. Each party shall protect confidential information and shall not disclose proprietary information to third parties except as permitted.
+3. Payment. The Customer shall pay each undisputed invoice within 30 days of receipt.
+4. Data protection. Each party shall apply appropriate security measures to personal data and notify the other party of a security incident without undue delay.
+5. Intellectual property. Ownership of work product shall transfer to the Customer upon full payment, subject to pre-existing materials.
+6. Limitation of liability. Neither party shall be liable for indirect or consequential loss, subject to the exclusions in this agreement.
+7. Termination. Either party may terminate this agreement by giving 30 days' written notice.
+8. Governing law. This agreement is governed by the laws of India and the courts of Hyderabad shall have jurisdiction.
+
+This fictional sample is for software demonstration only and is not legal advice.
